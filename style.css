@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+#navbar,div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#navbar{
+    width: 100%;
+    height: 60px;
+    background-color: #111827;
+    color:white;
+}
+
+body{
+    background-color:  #1f2937;
+}
+
+span{
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+#left{
+    position: absolute;
+    left:5px;
+    height: 60px;
+    width: 150px;
+    justify-content: space-around;
+
+}
+#right{
+    position: absolute;
+    right:5px;
+    height: 60px;
+    width: 150px;
+    justify-content: space-around;
+}
+i,#logo{
+    font-size: 26px;
+}
+
+.hover{
+    width: 40px;
+    height: 40px;
+}
+
+.hover:hover{
+    border-radius: 50%;
+    border: 1px solid white;
+    background-color: #1f2937;
+}
+
+#menu{
+    width: 150px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+    z-index: 5;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    position: absolute;
+    right: 5px ;
+    top:5px;
+    background-color:#111827;
+    justify-content: space-around;
+    visibility: hidden;
+
+}
+.bar1{
+    align-self: flex-start;
+}
+
+#container{
+    height:50px;
+    width: 100%;
+    padding-right: 40px;
+
+    margin-top: 30px;
+    display: block;
+
+}
+
+.taskitem{
+
+    height:50px;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.inputbox{
+
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+
+}
+
+.taskadd{
+
+    height: 50px;
+    width: 900px;
+    
+    border: 1px solid white;
+    color:white;
+    border-radius: 10px;
+    padding: 9px;
+    justify-content: flex-start;
+            /* Add breathing room */
+    white-space: nowrap;      /* Prevents wrapping */
+    overflow: hidden;         /* Hides overflow */
+    text-overflow: ellipsis;  /* Adds ... at end */
+
+}
+
+
